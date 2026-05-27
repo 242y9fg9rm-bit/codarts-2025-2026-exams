@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Year 1 Exam Overview — Staff · Global Musics · Codarts 2025–26</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+  :root {
+    --navy:       #002D6E;
+    --navy-mid:   #003d96;
+    --teal:       #007A8C;
+    --teal-light: #D0ECF0;
+    --amber:      #E87D14;
+    --amber-pale: #FFF4E5;
+    --bg:         #F0F5FA;
+    --white:      #ffffff;
+    --pale:       #EAF4F6;
+    --text:       #1A1A1A;
+    --mid:        #555;
+    --green:      #1A7A4A;
+    --green-pale: #E6F4EC;
+    --red:        #C0392B;
+    --red-pale:   #FEF0F0;
+    --border:     #e0e8f0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ─── HEADER ─── */
+  .site-header {
+    background: var(--navy);
+    padding: 14px 24px;
+    position: sticky; top: 0; z-index: 200;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    display: flex; align-items: center; gap: 14px;
+  }
+  .site-header img { height: 36px; width: auto; flex-shrink: 0; }
+  .site-header-text h1 { color: #fff; font-size: 0.88rem; font-weight: 600; }
+  .site-header-text p  { color: var(--teal-light); font-size: 0.72rem; margin-top: 1px; }
+  .staff-badge {
+    display: inline-block; background: var(--amber); color: #fff;
+    font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 2px 8px; border-radius: 3px;
+    margin-left: 6px; vertical-align: middle;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: linear-gradient(135deg, #001A45 0%, var(--navy) 55%, var(--teal) 100%);
+    padding: 36px 24px 32px;
+  }
+  .hero-inner { max-width: 780px; margin: 0 auto; color: #fff; }
+  .hero-inner h2 { font-size: 1.6rem; font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
+  .hero-inner p  { font-size: 0.88rem; opacity: 0.88; max-width: 600px; margin-bottom: 10px; }
+  .audience-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 4px;
+    padding: 5px 14px; font-size: 0.76rem;
+  }
+
+  /* ─── NAV TABS ─── */
+  .tab-wrapper {
+    background: var(--navy);
+    border-bottom: 2px solid rgba(0,122,140,0.4);
+    position: sticky; top: 65px; z-index: 150;
+    overflow-x: auto;
+  }
+  .tab-nav {
+    display: flex;
+    max-width: 780px; margin: 0 auto;
+    gap: 2px;
+    padding: 0 8px;
+    white-space: nowrap;
+  }
+  .tab-btn {
+    background: none; border: none; cursor: pointer;
+    color: rgba(255,255,255,0.55);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.78rem; font-weight: 500;
+    padding: 13px 16px 11px;
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+    letter-spacing: 0.02em;
+  }
+  .tab-btn:hover { color: rgba(255,255,255,0.85); }
+  .tab-btn.active {
+    color: #fff;
+    border-bottom-color: var(--amber);
+  }
+
+  /* ─── CONTENT ─── */
+  .content-area { max-width: 780px; margin: 0 auto; padding: 28px 20px 60px; }
+
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; animation: fadeUp 0.25s ease; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ─── SECTION TITLE ─── */
+  .section-title {
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--teal);
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 6px; margin: 28px 0 14px;
+  }
+  .section-title:first-child { margin-top: 0; }
+
+  /* ─── ALERTS ─── */
+  .alert { border-radius: 7px; padding: 13px 16px; margin-bottom: 10px; font-size: 0.87rem; }
+  .alert-amber { background: var(--amber-pale); border-left: 4px solid var(--amber); }
+  .alert-navy  { background: #E8EEF9; border-left: 4px solid var(--navy); }
+  .alert-green { background: var(--green-pale); border-left: 4px solid var(--green); }
+  .alert-red   { background: var(--red-pale); border-left: 4px solid var(--red); }
+  .alert strong { display: block; margin-bottom: 4px; font-weight: 600; }
+  .alert-amber strong { color: var(--amber); }
+  .alert-navy  strong { color: var(--navy); }
+  .alert-green strong { color: var(--green); }
+  .alert-red   strong { color: var(--red); }
+
+  /* ─── CONCEPT GRID ─── */
+  .concept-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media(min-width:540px){ .concept-grid { grid-template-columns: 1fr 1fr; } }
+  .concept-box { border-radius: 9px; padding: 18px 20px; }
+  .concept-box.portfolio { background: var(--navy); color: #fff; }
+  .concept-box.handin    { background: var(--teal); color: #fff; }
+  .concept-box h3 { font-size: 0.97rem; font-weight: 700; margin-bottom: 9px; }
+  .concept-box p  { font-size: 0.83rem; opacity: 0.92; line-height: 1.5; margin-bottom: 8px; }
+  .concept-box ul { padding-left: 16px; font-size: 0.81rem; opacity: 0.9; }
+  .concept-box li { margin-bottom: 3px; }
+  .concept-box .ctag {
+    display: inline-block; background: rgba(255,255,255,0.18);
+    border-radius: 3px; padding: 3px 9px;
+    font-size: 0.68rem; font-weight: 700; margin-top: 10px;
+  }
+
+  /* ─── PILLAR LABEL ─── */
+  .pillar-label {
+    background: var(--teal-light); color: var(--navy);
+    font-size: 0.68rem; font-weight: 800;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 7px 14px; border-radius: 4px;
+    margin: 22px 0 8px; display: inline-block;
+  }
+
+  /* ─── MODULE CARDS ─── */
+  .module-card {
+    background: var(--white);
+    border-radius: 9px;
+    box-shadow: 0 1px 4px rgba(0,45,110,0.08);
+    margin-bottom: 12px; overflow: hidden;
+  }
+  .module-header {
+    background: var(--navy); padding: 12px 16px;
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    cursor: pointer; user-select: none;
+  }
+  .module-header::after { content: '▾'; margin-left: auto; color: var(--teal-light); font-size: 1.1rem; flex-shrink: 0; transition: transform 0.2s; }
+  .module-card.open .module-header::after { transform: rotate(180deg); }
+  .module-name { color: #fff; font-size: 0.97rem; font-weight: 700; }
+  .module-code { color: var(--teal-light); font-size: 0.74rem; font-family: 'DM Mono', monospace; }
+  .ects-badge  { background: var(--teal); color: #fff; font-size: 0.71rem; font-weight: 700; padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+  .type-badge  { background: var(--amber); color: #fff; font-size: 0.67rem; font-weight: 700; padding: 2px 8px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
+
+  .module-body { display: none; padding: 0; }
+  .module-card.open .module-body { display: block; }
+
+  .module-row { display: flex; border-bottom: 1px solid var(--pale); align-items: flex-start; }
+  .module-row:last-child { border-bottom: none; }
+  .row-label {
+    width: 120px; min-width: 120px; padding: 11px 12px;
+    font-size: 0.67rem; font-weight: 700; color: var(--teal);
+    text-transform: uppercase; letter-spacing: 0.06em;
+    background: var(--pale); border-right: 1px solid var(--teal-light);
+  }
+  .row-label.staff { color: var(--amber); background: #FFF8EE; border-right-color: #F5D9A8; }
+  .row-content { flex: 1; padding: 11px 14px; font-size: 0.86rem; }
+  .row-content ul { padding-left: 16px; margin: 0; }
+  .row-content li { margin-bottom: 4px; }
+  .deadline-main { font-weight: 700; color: var(--teal); font-size: 0.93rem; }
+  .deadline-sub  { font-size: 0.79rem; color: var(--mid); margin-top: 3px; }
+  .resit-text    { font-size: 0.82rem; color: var(--mid); }
+  .no-resit      { color: var(--amber); font-weight: 700; font-size: 0.82rem; }
+  .badge         { display: inline-block; background: var(--teal-light); color: var(--navy); font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 3px; margin-right: 4px; }
+  .warn-chip     { display: inline-block; background: var(--red-pale); color: var(--red); font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 3px; border: 1px solid var(--red); margin-right: 4px; }
+
+  /* ─── DEADLINE BLOCKS ─── */
+  .deadline-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media(min-width:540px){ .deadline-grid { grid-template-columns: 1fr 1fr 1fr; } }
+  .dl-block { border-radius: 9px; padding: 16px 18px; color: #fff; }
+  .dl-block.teal  { background: var(--teal); }
+  .dl-block.navy  { background: var(--navy); }
+  .dl-block.amber { background: var(--amber); }
+  .dl-block .date { font-size: 0.95rem; font-weight: 800; margin-bottom: 10px; line-height: 1.3; }
+  .dl-block ul { list-style: none; padding: 0; font-size: 0.81rem; opacity: 0.92; }
+  .dl-block li { padding: 2px 0; }
+  .dl-block li::before { content: '→ '; opacity: 0.65; }
+
+  /* ─── ROLE TABLE ─── */
+  .role-table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+  .role-table th { background: var(--navy); color: #fff; padding: 9px 12px; text-align: left; font-size: 0.74rem; font-weight: 700; }
+  .role-table td { padding: 9px 12px; border-bottom: 1px solid var(--pale); vertical-align: top; }
+  .role-table tr:nth-child(even) td { background: var(--pale); }
+  .role-table tr:last-child td { border-bottom: none; }
+
+  /* ─── LEARNING AIMS ─── */
+  .la-grid { display: grid; gap: 8px; }
+  .la-item {
+    display: grid; grid-template-columns: 42px 1fr;
+    gap: 10px; align-items: start;
+    padding: 10px 13px; background: var(--white);
+    border-radius: 7px; border-left: 3px solid var(--navy);
+  }
+  .la-item.amber-border { border-left-color: var(--amber); }
+  .la-item.teal-border  { border-left-color: var(--teal); }
+  .la-num  { font-weight: 700; font-size: 0.88rem; color: var(--navy); }
+  .la-num.amber { color: var(--amber); }
+  .la-num.teal  { color: var(--teal); }
+  .la-title { font-weight: 600; font-size: 0.87rem; color: var(--navy); margin-bottom: 3px; }
+  .la-title.amber { color: var(--amber); }
+  .la-title.teal  { color: var(--teal); }
+  .la-desc  { font-size: 0.8rem; color: var(--mid); }
+
+  /* ─── SYSTEM CARDS ─── */
+  .sys-card {
+    background: var(--white); border-radius: 9px;
+    border: 1.5px solid var(--border);
+    padding: 14px 18px; margin-bottom: 10px;
+  }
+  .sys-card h3 { font-size: 0.9rem; font-weight: 700; color: var(--navy); margin-bottom: 5px; }
+  .sys-card p  { font-size: 0.84rem; color: var(--mid); }
+
+  /* ─── NOTE LIST ─── */
+  .note-list { display: flex; flex-direction: column; gap: 8px; }
+  .note-item {
+    background: var(--white); border-radius: 7px;
+    padding: 12px 16px; border-left: 4px solid var(--navy);
+    font-size: 0.86rem;
+  }
+  .note-item strong { display: block; color: var(--navy); margin-bottom: 4px; font-size: 0.84rem; }
+  .note-item p { color: var(--mid); }
+  .note-item.warn { border-left-color: var(--red); }
+  .note-item.warn strong { color: var(--red); }
+
+  /* ─── BSA BOX ─── */
+  .bsa-box {
+    background: linear-gradient(135deg, var(--navy), var(--teal));
+    border-radius: 9px; padding: 20px 22px; color: #fff; margin-top: 20px;
+  }
+  .bsa-box h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+  .bsa-box p  { font-size: 0.86rem; opacity: 0.9; line-height: 1.6; }
+  .bsa-box a  { color: var(--teal-light); }
+
+  /* ─── FOOTER ─── */
+  .site-footer {
+    background: var(--navy); color: var(--teal-light);
+    text-align: center; font-size: 0.74rem; padding: 18px 16px; margin-top: 48px;
+  }
+
+  /* scrollbar */
+  .tab-wrapper::-webkit-scrollbar { height: 3px; }
+  .tab-wrapper::-webkit-scrollbar-track { background: transparent; }
+  .tab-wrapper::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="site-header-text">
+    <h1>Global Musics · Codarts Rotterdam <span class="staff-badge">Staff</span></h1>
+    <p>Year 1 Exam Overview · Academic Year 2025–2026</p>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <h2>Year 1 — Exam Overview 2025–2026</h2>
+    <p>Deadlines, submission types, assessors, coordinator responsibilities, and key process notes — all in one place. Use the tabs below to navigate.</p>
+    <div class="audience-tag">For: Teachers · Study Coaches · Coordinators · Department Staff</div>
+  </div>
+</div>
+
+<!-- STICKY NAV TABS -->
+<div class="tab-wrapper">
+  <nav class="tab-nav" role="tablist">
+    <button class="tab-btn active" data-tab="overview"   role="tab">Overview</button>
+    <button class="tab-btn"        data-tab="concepts"   role="tab">Portfolio vs Product</button>
+    <button class="tab-btn"        data-tab="modules"    role="tab">Modules</button>
+    <button class="tab-btn"        data-tab="deadlines"  role="tab">Deadlines</button>
+    <button class="tab-btn"        data-tab="aims"       role="tab">Learning Aims</button>
+    <button class="tab-btn"        data-tab="systems"    role="tab">Systems</button>
+    <button class="tab-btn"        data-tab="reminders"  role="tab">Staff Reminders</button>
+  </nav>
+</div>
+
+<div class="content-area">
+
+  <!-- ═══════════════════════════════════════════
+       TAB 1 — OVERVIEW
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel active" id="tab-overview">
+
+    <p class="section-title">BSA &amp; Progression</p>
+    <div class="alert alert-green">
+      <strong>BSA — year-end progression</strong>
+      Students need a minimum of <strong>45 ECTS passed</strong> to receive a positive BSA and progress to Year 2. Professional Skills (4 ECTS) contributes to this total — it is not a separate mandatory requirement.
+    </div>
+
+    <p class="section-title">Coordinator rule — Year 1</p>
+    <div class="alert alert-navy">
+      <strong>Grade entry in Osiris</strong>
+      For the coming 3 years, coordinators guide the assessment process and <strong>submit all grades in Osiris</strong> based on the commission's results. Required for all modules except Projects, Professional Skills, and Theory of Music. Results must be entered within <strong>21 working days</strong> of the deadline.
+    </div>
+
+    <p class="section-title">Late submissions</p>
+    <div class="alert alert-amber">
+      <strong>Late submission — process for staff</strong>
+      A late submission means the student will need to sit the re-exam where one is available. Students must contact their <strong>Student Coordinator / Study Coach</strong> immediately. Study Coaches: log all late submission conversations and inform the module teacher promptly.
+    </div>
+
+    <p class="section-title">Coordinator responsibilities — quick table</p>
+    <div style="overflow-x:auto;">
+      <table class="role-table">
+        <thead>
+          <tr><th>Module</th><th>Coordinator</th><th>Osiris entry?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Training &amp; Skills</td><td>Sofia / Nils / Marijn (per student)</td><td><span class="badge">Required</span></td></tr>
+          <tr><td>Ensembles</td><td>Sofia / Marijn (per ensemble)</td><td><span class="badge">Required</span></td></tr>
+          <tr><td>Creative Skills</td><td>Mutlu (SR) / Marijn (CaSA)</td><td><span class="badge">Required</span></td></tr>
+          <tr><td>Projects (P&amp;D)</td><td>—</td><td><span style="color:var(--mid);font-size:0.82rem;">Not required</span></td></tr>
+          <tr><td>Specialisation CaSA</td><td>Marijn</td><td><span class="badge">Required</span></td></tr>
+          <tr><td>Specialisation SR</td><td>Mutlu</td><td><span class="badge">Required</span></td></tr>
+          <tr><td>Theory of Music</td><td>—</td><td><span style="color:var(--mid);font-size:0.82rem;">Not required</span></td></tr>
+          <tr><td>Contextual Studies</td><td>Barbaros</td><td><span class="badge">Required</span></td></tr>
+          <tr><td>Professional Skills</td><td>—</td><td><span style="color:var(--mid);font-size:0.82rem;">Not required</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bsa-box" style="margin-top:24px;">
+      <h3>Questions or corrections?</h3>
+      <p>Contact Jan Kuhr — <a href="mailto:globalmusics@codarts.nl">globalmusics@codarts.nl</a><br>
+      For student scheduling: check Asimut or reach out to the coordination team.</p>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TAB 2 — PORTFOLIO VS PRODUCT
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-concepts">
+
+    <p class="section-title">Know the difference</p>
+    <div class="concept-grid">
+      <div class="concept-box portfolio">
+        <h3>📁 Portfolio</h3>
+        <p>A body of work built <strong>cyclically across the year</strong> and submitted as a whole at the end. Tied to <strong>Learning Aim 6</strong> — the student reflects on, connects, and integrates their development across all blocks. Not a single assignment.</p>
+        <ul>
+          <li>Cyclical — each block builds on the last</li>
+          <li>Requires reflection and integration across blocks</li>
+          <li>Lives and is submitted in <strong>Mahara</strong></li>
+          <li>Assessed holistically by a commission</li>
+        </ul>
+        <span class="ctag">3 modules: Training &amp; Skills · Professional Skills · Ensembles</span>
+      </div>
+      <div class="concept-box handin">
+        <h3>📄 Product hand-in</h3>
+        <p>A <strong>series of fixed assignments tied to the block</strong>. The student completes a defined task and submits it at the module deadline. No cross-block reflection required.</p>
+        <ul>
+          <li>Fixed assignment per module / block</li>
+          <li>No cross-block reflection required</li>
+          <li>Submitted via <strong>MyLMS</strong> hand-in box</li>
+          <li>Assessed against the module rubric</li>
+        </ul>
+        <span class="ctag">Creative Skills · Projects · Specialisations · Contextual Studies · Theory of Music</span>
+      </div>
+    </div>
+    <div class="alert alert-amber" style="margin-top:14px;">
+      <strong>Why this matters for staff</strong>
+      Students (and staff) often confuse these. A student who has been "working on things" all year has not necessarily <em>submitted</em> their portfolio. Always confirm in Mahara that the submission is complete — not just saved as a draft. For product hand-ins, verify the correct MyLMS box was used.
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TAB 3 — MODULES
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-modules">
+
+    <div class="pillar-label">The Performer</div>
+
+    <!-- Training & Skills -->
+    <div class="module-card open" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Training &amp; Skills</span>
+        <span class="module-code">GM-T&amp;S-PD-20</span>
+        <span class="ects-badge">20 ECTS</span>
+        <span class="type-badge">Portfolio</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Instrument: Technique &amp; Style &nbsp;·&nbsp; Improvisation &nbsp;·&nbsp; Side Subject</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content">
+            <strong>Cyclical portfolio assessment</strong> — linked to Learning Aim 6. Commission of 3: 2 voting members + 1 chair. The commission reads and assesses the portfolio.
+          </div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Full portfolio (Blocks 1–5 + recording + Block 5 reflection) via <strong>Mahara</strong>. Recording slot already booked in Asimut. Students help each other record. Audience optional. Full instructions on MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content">
+            <div class="deadline-main">Portfolio: 26 June 2026 at 16:00</div>
+            <div class="deadline-sub">Commission assessment: 29 June – 17 July 2026 (onsite or online — Coordinator's discretion)</div>
+          </div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Commission</div>
+          <div class="row-content">
+            <ul>
+              <li><strong>Member 1:</strong> Main Subject Teacher — voting</li>
+              <li><strong>Member 2:</strong> Improvisation Teacher — voting</li>
+              <li><strong>Chair:</strong> Coordinator (Mutlu / Marijn / Sofia / Nils / Barbaros) — ensures process, does not vote</li>
+            </ul>
+            <span style="font-size:0.8rem;color:var(--mid);display:block;margin-top:5px;">16 students total. Coordinator books date for commission to meet.</span>
+          </div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">⚠ Attendance</div>
+          <div class="row-content">
+            <span class="warn-chip">MANDATORY</span> The <strong>Improvisation teacher</strong> must provide a <strong>full attendance overview from Block 2–5</strong> to <strong>Student Services (Eddy)</strong> by <strong>26 June 2026</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ensembles -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Ensembles</span>
+        <span class="module-code">GM-ENS-PD-08</span>
+        <span class="ects-badge">8 ECTS</span>
+        <span class="type-badge">Portfolio + Performance</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Ensemble — SR: Silk Roads ensembles / CaSA ensembles</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Cyclical portfolio (gate) + live performance assessment.</strong> Commission must read the portfolio <em>before</em> the performance takes place.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Ensemble portfolio via MyLMS (gate), then performs live. Portfolio must be confirmed received before performance access is granted.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content">
+            <div class="deadline-main">Portfolio gate: 29 May 2026 at 16:00</div>
+            <div class="deadline-sub">Performance: during Wanderlust — all dates in Asimut.</div>
+          </div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="no-resit">No standard resit — one opportunity only.</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Panel</div>
+          <div class="row-content">Teacher 1 + Teacher 2 + Coordinator (Chair). 18 ensembles: 8 Silk Roads + 10 CaSA. Coordinators: Sofia / Marijn.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">⚠ Attendance</div>
+          <div class="row-content">
+            <span class="warn-chip">MANDATORY</span> The <strong>ensemble teacher</strong> must submit an <strong>attendance overview from Block 2–4</strong> to <strong>Student Services (Eddy)</strong> by <strong>29 May 2026</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar-label">The Maker</div>
+
+    <!-- Creative Skills -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Creative Skills</span>
+        <span class="module-code">GM-CRS-PD-03</span>
+        <span class="ects-badge">3 ECTS</span>
+        <span class="type-badge">Product hand-in</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Transcription &nbsp;·&nbsp; Technology</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Product hand-in</strong> — Block 4 assignment, submitted once via MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Block 4 assignment. All instructions in the Block 4 assignment brief.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content"><div class="deadline-main">Friday 29 May 2026 at 16:00</div></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessors</div>
+          <div class="row-content">SR track: Michalis + Mutlu · CaSA track: Marc + Marijn<br><span style="font-size:0.8rem;color:var(--mid);">Panel assesses together per track — shared date, time and room needed.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Projects (Performance &amp; Dev.)</span>
+        <span class="module-code">GM-P&amp;D-PD-06</span>
+        <span class="ects-badge">6 ECTS</span>
+        <span class="type-badge">Product hand-in</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Projects</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Product hand-in</strong> — single assignment via MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Assignment following the brief given in the module. Submit via MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content"><div class="deadline-main">Friday 29 May 2026 at 16:00</div></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessors</div>
+          <div class="row-content">Juliano + Head of Department</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar-label">The Ambassador</div>
+
+    <!-- Spec CaSA -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Specialisation CaSA</span>
+        <span class="module-code">GM-SCS-PD-10</span>
+        <span class="ects-badge">10 ECTS</span>
+        <span class="type-badge">Product hand-in</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Language &nbsp;·&nbsp; CaSA Rhythm &nbsp;·&nbsp; Dance &nbsp;·&nbsp; Music Appreciation</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Product hand-in</strong> — CaSA students only.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Assignment task published by <strong>8 May 2026</strong> on MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content"><div class="deadline-main">19 June 2026 at 16:00</div></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessors</div>
+          <div class="row-content">ESP: Elena + Udo + Lilian · BRZ/PORT: Elena + Udo + Lilian · Coordinator: Marijn<br><span style="font-size:0.8rem;color:var(--mid);">Shared date, time and room needed for joint session.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Spec SR -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Specialisation SR (Maqam / Silk Roads)</span>
+        <span class="module-code">GM-SMA-PD-10</span>
+        <span class="ects-badge">10 ECTS</span>
+        <span class="type-badge">Product hand-in</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Maqam Theory I &nbsp;·&nbsp; Rhythmic Theory &amp; Usul &nbsp;·&nbsp; Maqam History &nbsp;·&nbsp; Maqam Ensemble</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Product hand-in</strong> — SR students only.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Assignment task published by <strong>8 May 2026</strong> on MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content"><div class="deadline-main">19 June 2026 at 16:00</div></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessors</div>
+          <div class="row-content">Michalis + Alper + Barbaros · Coordinator: Mutlu<br><span style="font-size:0.8rem;color:var(--mid);">Shared date, time and room needed for joint session.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Theory of Music -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Theory of Music</span>
+        <span class="module-code">GM-TOM-PD-05</span>
+        <span class="ects-badge">5 ECTS</span>
+        <span class="type-badge">Assignment + Written exam</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Theory of Music <span style="font-size:0.8rem;color:var(--mid);">(connects to Transcription and Improvisation)</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Two-part:</strong> written assignment (MyLMS) + written exam (180 min, in person).</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Assignment via MyLMS + sits written exam in person.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content">
+            <div class="deadline-main">Assignment: 26 June 2026 at 16:00</div>
+            <div class="deadline-sub">Written exam: ~June 2026 — date TBC by Codarts</div>
+          </div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessor</div>
+          <div class="row-content">Wobbe — assesses both assignment and written exam independently.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contextual Studies -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Contextual Studies</span>
+        <span class="module-code">GM-COS-PD-04</span>
+        <span class="ects-badge">4 ECTS</span>
+        <span class="type-badge">Product hand-in</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Global Context &nbsp;·&nbsp; Global Musics</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content"><strong>Product hand-in</strong> — single assignment, submitted via MyLMS.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Assignment following the brief given in the module.</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content"><div class="deadline-main">26 June 2026 at 16:00</div></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessors</div>
+          <div class="row-content">Bárbara + Juliano — assess together. <strong>Barbaros</strong> ensures the process and submits the grade in Osiris. Shared date, time and room needed.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar-label">The Professional</div>
+
+    <!-- Professional Skills -->
+    <div class="module-card" data-module>
+      <div class="module-header" onclick="toggleModule(this)">
+        <span class="module-name">Professional Skills</span>
+        <span class="module-code">GM-PRS-PD-04</span>
+        <span class="ects-badge">4 ECTS</span>
+        <span class="type-badge">Portfolio</span>
+      </div>
+      <div class="module-body">
+        <div class="module-row">
+          <div class="row-label">Subjects</div>
+          <div class="row-content">Professional Skills</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Type</div>
+          <div class="row-content">
+            <strong>Cyclical portfolio</strong> — built across the year in Mahara, submitted at end of year.<br>
+            <span style="font-size:0.8rem;color:var(--mid);">The grade Wobbe assigns also provides supporting evidence towards the other portfolio modules (Training &amp; Skills and Ensembles), reinforcing the student's overall professional development narrative.</span>
+          </div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Submission</div>
+          <div class="row-content">Professional Skills portfolio via Mahara (MyLMS).</div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Deadline</div>
+          <div class="row-content"><div class="deadline-main">26 June 2026 at 16:00</div></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label">Resit</div>
+          <div class="row-content"><span class="resit-text">24 August 2026 at 16:00</span></div>
+        </div>
+        <div class="module-row">
+          <div class="row-label staff">Assessor</div>
+          <div class="row-content">Wobbe — reviews independently via Mahara and enters result in Osiris.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TAB 4 — DEADLINES
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-deadlines">
+
+    <p class="section-title">Deadline summary at a glance</p>
+    <div class="deadline-grid">
+      <div class="dl-block teal">
+        <div class="date">29 May 2026<br>at 16:00</div>
+        <ul>
+          <li>Creative Skills</li>
+          <li>Projects (P&amp;D)</li>
+          <li>Ensembles portfolio gate</li>
+          <li style="opacity:0.65;font-size:0.75rem;">Ensemble attendance → Student Services</li>
+        </ul>
+      </div>
+      <div class="dl-block navy">
+        <div class="date">19 June 2026<br>at 16:00</div>
+        <ul>
+          <li>Specialisation CaSA</li>
+          <li>Specialisation SR (Maqam)</li>
+        </ul>
+      </div>
+      <div class="dl-block amber">
+        <div class="date">26 June 2026<br>at 16:00</div>
+        <ul>
+          <li>Training &amp; Skills (portfolio)</li>
+          <li>Professional Skills (portfolio)</li>
+          <li>Theory of Music (assignment)</li>
+          <li>Contextual Studies</li>
+          <li style="opacity:0.65;font-size:0.75rem;">T&amp;S attendance → Student Services</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="section-title" style="margin-top:28px;">Resit deadline — all modules</p>
+    <div class="alert alert-navy">
+      <strong>24 August 2026 at 16:00</strong>
+      All resit submissions (except Ensembles — no standard resit) are due on this date.
+    </div>
+
+    <p class="section-title">Specialisation task release</p>
+    <div class="alert alert-amber">
+      <strong>8 May 2026 — Task release on MyLMS</strong>
+      Both Specialisation CaSA and SR tasks must be live on MyLMS by 8 May. Make sure this is in place well in advance.
+    </div>
+
+    <p class="section-title">Commission assessment window</p>
+    <div class="alert alert-green">
+      <strong>T&amp;S commission: 29 June – 17 July 2026</strong>
+      Coordinator's discretion whether onsite or online. Coordinate with Main Subject and Improvisation teachers to find a shared date.
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TAB 5 — LEARNING AIMS
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-aims">
+
+    <p class="section-title">The 6 Generic Learning Aims</p>
+    <p style="font-size:0.83rem;color:var(--mid);margin-bottom:14px;">These six learning aims — rooted in L. Dee Fink's taxonomy of Significant Learning — appear consistently across all Year 1 Global Musics modules. The BoKS for each module specifies exactly which content is assessed under each aim.</p>
+
+    <div class="la-grid">
+      <div class="la-item">
+        <div class="la-num">LA 1</div>
+        <div>
+          <div class="la-title">Foundational Knowledge</div>
+          <div class="la-desc">The student understands and remembers key concepts, terms, and relationships listed in the BoKS for this module.</div>
+        </div>
+      </div>
+      <div class="la-item">
+        <div class="la-num">LA 2</div>
+        <div>
+          <div class="la-title">Application</div>
+          <div class="la-desc">The student knows how to use the content — applying knowledge and skills in relevant musical and professional contexts.</div>
+        </div>
+      </div>
+      <div class="la-item">
+        <div class="la-num">LA 3</div>
+        <div>
+          <div class="la-title">Integration</div>
+          <div class="la-desc">The student applies fundamental concepts in structured tasks that connect to other modules — sending and receiving knowledge across subjects.</div>
+        </div>
+      </div>
+      <div class="la-item">
+        <div class="la-num">LA 4</div>
+        <div>
+          <div class="la-title">Human Dimension</div>
+          <div class="la-desc">The student engages with traditions, practices, and cultural codes other than their own, as introduced in the curriculum.</div>
+        </div>
+      </div>
+      <div class="la-item amber-border">
+        <div class="la-num amber">LA 5a</div>
+        <div>
+          <div class="la-title amber">Caring — Participation</div>
+          <div class="la-desc">The student actively participated. Attendance is a key factor. <em>Applies to: Improvisation (within T&amp;S), Ensembles, and Professional Skills.</em></div>
+        </div>
+      </div>
+      <div class="la-item teal-border">
+        <div class="la-num teal">LA 5b</div>
+        <div>
+          <div class="la-title teal">Caring — Personal Relevance</div>
+          <div class="la-desc">The student engaged with the module through the opportunities provided, becoming familiar with aspects personally relevant to them.</div>
+        </div>
+      </div>
+      <div class="la-item">
+        <div class="la-num">LA 6</div>
+        <div>
+          <div class="la-title">Learning How to Learn</div>
+          <div class="la-desc">The student knows how to keep on learning about this study area. This aim drives the <strong>portfolio modules</strong> — assessed through cyclical reflection supported by the Professional Skills learning trajectory.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TAB 6 — SYSTEMS
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-systems">
+
+    <p class="section-title">Platform overview</p>
+
+    <div class="sys-card">
+      <h3>MyLMS (Moodle)</h3>
+      <p>The main learning platform. Each module has a personal hand-in box per student. Assignment briefs, module instructions, and results are posted here. Staff can view submissions and resources across all modules.</p>
+    </div>
+
+    <div class="sys-card">
+      <h3>Mahara (inside MyLMS)</h3>
+      <p>Central digital storage for each student's work. Students upload and store material here throughout the year and can build multiple portfolios from that one space. Three portfolio modules use Mahara: <strong>Training &amp; Skills, Professional Skills, and Ensembles</strong>. Staff need Mahara access to review portfolio submissions — contact the department if you need this set up.</p>
+    </div>
+
+    <div class="sys-card">
+      <h3>Asimut</h3>
+      <p>Room and schedule booking system. Recording slots for Training &amp; Skills are already booked. Performance dates for Ensembles (Wanderlust) are in Asimut. Coordinators can view and manage schedules here.</p>
+    </div>
+
+    <div class="sys-card">
+      <h3>Osiris — grade submission</h3>
+      <p>Osiris is where results are officially registered. Results are on a 2-point scale: <strong>Voldoende · Onvoldoende · Niet deelgenomen</strong>. For the coming 3 years, Coordinators submit all grades into Osiris based on the commission's results. Results must be in Osiris within <strong>21 working days</strong> of the deadline.</p>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TAB 7 — STAFF REMINDERS
+  ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-reminders">
+
+    <p class="section-title">Key reminders for staff</p>
+    <div class="note-list">
+
+      <div class="note-item warn">
+        <strong>⚠ Main Subject teachers — Improvisation integration</strong>
+        <p>Teachers of Main Subject / Primary Instrument: ensure that students are <strong>actively integrating Improvisation into their lessons</strong>. Ask your students about it and support them. This is part of Training &amp; Skills and is assessed as part of the portfolio.</p>
+      </div>
+
+      <div class="note-item warn">
+        <strong>⚠ Attendance records — Improvisation, Ensembles &amp; Professional Skills only</strong>
+        <p>Attendance must be evidenced for these three modules. If records are not submitted on time, the student risks failing. <strong>Improvisation (T&amp;S):</strong> Block 2–5 → Student Services (Eddy) by 26 June. <strong>Ensemble teachers:</strong> Block 2–4 → Student Services (Eddy) by 29 May. Professional Skills attendance is tracked by Wobbe.</p>
+      </div>
+
+      <div class="note-item">
+        <strong>Portfolios — confirm submission, not just saved drafts</strong>
+        <p>Always verify in Mahara that a student has actually submitted — not just saved a draft. A saved portfolio is not a submission.</p>
+      </div>
+
+      <div class="note-item">
+        <strong>Ensembles — read portfolio before performance</strong>
+        <p>The commission must read the ensemble portfolio before the performance assessment. Portfolio gate must be confirmed before scheduling the performance slot. No portfolio confirmation = no performance access.</p>
+      </div>
+
+      <div class="note-item">
+        <strong>Specialisation task release — 8 May 2026</strong>
+        <p>Both Specialisation CaSA and SR tasks must be live on MyLMS by 8 May. Make sure this is in place.</p>
+      </div>
+
+      <div class="note-item">
+        <strong>Osiris — enter grades within 21 working days</strong>
+        <p>Coordinators enter results in Osiris within 21 working days of the deadline. Late entries cause problems for BSA processing.</p>
+      </div>
+
+      <div class="note-item">
+        <strong>BSA — 45 ECTS threshold</strong>
+        <p>Students need 45 ECTS passed for a positive BSA. All modules count. Professional Skills contributes 4 ECTS.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div><!-- /content-area -->
+
+<footer class="site-footer">
+  Codarts University of the Arts Rotterdam · Department of Global Musics · Academic Year 2025–2026 · Staff version · globalmusics@codarts.nl
+</footer>
+
+<script>
+  // ─── TAB SWITCHING ───
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  // ─── MODULE ACCORDION ───
+  function toggleModule(header) {
+    const card = header.closest('.module-card');
+    card.classList.toggle('open');
+  }
+</script>
+</body>
+</html>
